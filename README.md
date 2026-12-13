@@ -31,7 +31,7 @@ Whether you are looking to replace heavy legacy suites like **Blender**, **AutoC
 
 | Legacy Software | Domain | Rust Equivalent | Key Differentiator |
 | :--- | :--- | :--- | :--- |
-| **Blender** (Headless / CAD) | 3D modeling & CAD | **[Sculta](https://github.com/wrong-nebula/sculta)** [![GitHub stars](https://img.shields.io/github/stars/wrong-nebula/sculta?style=social&color=white)](https://github.com/wrong-nebula/sculta/stargazers) (`wrong-nebula/sculta`) | 1.7 MB native binary (0.8 MB WASM) replacing ~1 GB headless Blender; uses declarative Sculta-Pipe syntax, zero GPU, ~15 ms cold-start, and built-in MCP server. |
+| **Blender** (Headless / CAD) | 3D modeling & CAD | **[Sculta](https://github.com/wrong-nebula/sculta)** [![GitHub_Stars](https://img.shields.io/github/stars/wrong-nebula/sculta?style=social&color=white)](https://github.com/wrong-nebula/sculta/stargazers) (`wrong-nebula/sculta`) | 1.7 MB native binary (0.8 MB WASM) replacing ~1 GB headless Blender; uses declarative Sculta-Pipe syntax, zero GPU, ~15 ms cold-start, and built-in MCP server. |
 | **AutoCAD** | 2D/3D CAD drafting | **CADCraft** (ArtCraft) | Native DWG support, parametric constraints, and MCP automation without heavy legacy runtimes. |
 | **Substance 3D Painter** | 3D texture painting | **TextureCraft** (ArtCraft) | GPU-accelerated 3D mesh texture painting rebuilt in pure Rust. |
 | **Substance 3D Designer** | Procedural materials | **MaterialCraft** (ArtCraft) | Node-based procedural material authoring in native Rust. |
